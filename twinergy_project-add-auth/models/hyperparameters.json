@@ -1,0 +1,12 @@
+{
+  "lstm_units": 64,
+  "dense_units": 5,
+  "batch_size": 16,
+  "optimizer": "rmsprop",
+  "lookback": 24,
+  "n_features": 25,
+  "test_r2_overall": 0.9961,
+  "test_mae_overall": 371854,
+  "test_r2_occupied": 0.9864,
+  "test_mae_occupied": 2054683
+}
